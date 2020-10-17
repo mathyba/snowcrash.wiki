@@ -1,3 +1,1 @@
-level00
-level01
-level02
+level resolution
