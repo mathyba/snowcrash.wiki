@@ -41,10 +41,9 @@ We are lacking information to reverse the password with most transposition and m
 Attempt to use the site's brute-force password decryption yields no obviously correct result.  
 
 Heading to the tool for Ceasar encryption (commonly known as rot), we can try all rotations:  
-[[/images/dcode.jpg|Image of password decryption]]
+[[/images/dcode_cesar.jpg|Image of password decryption]]
 
-The result when the password is submitted to a rotation of 15 characters is suspiciously well-worded:  
-that's the flag!  
+The result when the password is submitted to a rotation of 15 characters is suspiciously well-worded.
 
-Log in flag00 and run getflag to get the token for level01.
+Log in as flag00 with password `nottohardhere` and run getflag to get the token for level01.
 
