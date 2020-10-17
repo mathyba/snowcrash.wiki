@@ -1,2 +1,3 @@
-[[Wiki level00]]
-[[Wiki level01]]  
+[[level00]]
+[[level01]]  
+
