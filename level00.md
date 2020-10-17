@@ -29,8 +29,10 @@ cdiiddwpgswtgt
 This password does not work for flag00 nor level01... maybe it's encrypted?  
 Let's head to dcode.fr, to see if cryptography tools can help decode the password.  
 
-If we check the "indice de coïncidence", we get a value of 0.07692. Here's the information provided by the website:  
+If we check the "indice de coïncidence", we get a value of 0.07692: 
+[[/images/dcode_ic.jpg|Compute coincidence index on dcode.fr]]
 
+Furthermore, the website provides an analysis of this value:
 > Si l'indice de coincidence est grand (proche de 0.070), c'est à dire similaire à celui d'un message non chiffré,
 > alors le message a probablement subit une transposition (lettres déplacées)
 > ou substitution monoalphabetique (une même lettre ne peut être remplacée que par une seule autre).
