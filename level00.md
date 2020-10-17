@@ -1,1 +1,48 @@
-# Level00 resolution
+# LEVEL 00
+
+## Main concepts encountered
+
+Permissions and password encryption
+
+## Initial Context
+
+Our home directory is empty.\
+However, we are provided a hint: to look for files belonging to user flag00.  
+
+## Solve the challenge
+
+Look for files that belong to flag00.  
+We can redirect errors to /dev/null to unclutter the output.  
+```
+level00@SnowCrash:~$ find / -group flag00 2>/dev/null
+/usr/sbin/john
+/rofs/usr/sbin/john
+```
+
+If we display the content of these two files, we get a password:  
+```
+level00@SnowCrash:~$ cat `find / -group flag00 2>/dev/null`
+cdiiddwpgswtgt
+cdiiddwpgswtgt
+```
+
+This password does not work for flag00 nor level01... maybe it's encrypted?  
+Let's head to dcode.fr, to see if cryptography tools can help decode the password.  
+
+If we check the "indice de coïncidence", we get a value of 0.07692. Here's the information provided by the website:  
+
+> Si l'indice de coincidence est grand (proche de 0.070), c'est à dire similaire à celui d'un message non chiffré,
+> alors le message a probablement subit une transposition (lettres déplacées)
+> ou substitution monoalphabetique (une même lettre ne peut être remplacée que par une seule autre).
+
+We are lacking information to reverse the password with most transposition and monoalphabetic encryption.  
+Attempt to use the site's brute-force password decryption yields no obviously correct result.  
+
+Heading to the tool for Ceasar encryption (commonly known as rot), we can try all rotations:  
+[[/images/dcode.jpg|Image of password decryption]]
+
+The result when the password is submitted to a rotation of 15 characters is suspiciously well-worded:  
+that's the flag!  
+
+Log in flag00 and run getflag to get the token for level01.
+
