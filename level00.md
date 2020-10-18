@@ -1,8 +1,4 @@
 # LEVEL 00
-COUCOU
-LALA
-TOTO
-TATA
 
 ## Main concepts encountered
 
